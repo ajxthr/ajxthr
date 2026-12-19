@@ -7,7 +7,7 @@ Engineering student exploring **open-source** and **cybersecurity & networking**
 ### Tools & Tech
 - **Languages:** Python
 - **Workflow:** Git, GitHub, Linux
-- **Tools:**Wireshark, Burp Suite, nmap, metasploit
+- **Tools:** Wireshark, Burp Suite, nmap, metasploit
 
 ### Connect
 - **Email:** ajxthr@gmail.com
