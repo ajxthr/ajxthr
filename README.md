@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Ajith Rajesh 
 
-<!--
-**ajxthr/ajxthr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering student exploring **open-source** and **cybersecurity & networking**
 
-Here are some ideas to get you started:
+### What I'm Working On
+- Preparing for **GSoC 2027** — exploring **OWASP Nettacker** (Python) and **The Libreswan Project** (C / IPsec).
+### Tools & Tech
+- **Languages:** Python
+- **Workflow:** Git, GitHub, Linux
+- **Tools:**Wireshark, Burp Suite, nmap, metasploit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect
+- **Email:** ajxthr@gmail.com
