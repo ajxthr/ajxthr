@@ -1,13 +1,5 @@
-# Hi, I'm Ajith Rajesh 
+# Hi, I'm Ajith!
 
-Engineering student exploring **open-source** and **cybersecurity & networking**
-
-### What I'm Working On
-- Preparing for **GSoC 2027** — exploring **OWASP OWTF** (Python) 
-### Tools & Tech
-- **Languages:** Python,C 
-- **Workflow:** Git, GitHub, Linux
-- **Tools:** Wireshark, Burp Suite, nmap, metasploit
-
-### Connect
-- **Email:** ajxthr@gmail.com
+### Currently Working On
+- Contributing to open-source security and reverse-engineering repositories.
+- Exploring **Rizin** and active **OWASP** sub-projects.
