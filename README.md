@@ -3,7 +3,7 @@
 Engineering student exploring **open-source** and **cybersecurity & networking**
 
 ### What I'm Working On
-- Preparing for **GSoC 2027** — exploring **OWASP Nettacker** (Python) and **The Libreswan Project** (C / IPsec).
+- Preparing for **GSoC 2027** — exploring **OWASP OWTF** (Python) 
 ### Tools & Tech
 - **Languages:** Python
 - **Workflow:** Git, GitHub, Linux
