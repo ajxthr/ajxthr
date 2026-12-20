@@ -1,5 +1,5 @@
 # 💫 About Me:
-Computer Science student specializing in Cybersecurity.<br>Currently working on:<br>- Contributing to open-source security and reverse-engineering repositories.<br>- Exploring  and active  sub-projects.
+Computer Science student specializing in Cybersecurity.<br>Currently working on:<br>- Contributing to open-source security and reverse-engineering repositories.<br>- Exploring rizin and active OWASP sub-projects.
 
 
 
